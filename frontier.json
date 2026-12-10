@@ -1,0 +1,12 @@
+{
+  "slug": "lubbock-audit",
+  "nodeId": "lubbock-audit",
+  "title": "Lubbock spending audit",
+  "shortLabel": "Lubbock audit",
+  "question": "Where does Lubbock's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-lubbock-audit",
+  "benchmarkToolsSha": null
+}
